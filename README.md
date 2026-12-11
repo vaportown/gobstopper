@@ -1,3 +1,7 @@
+> **Retired.** Gobstopper is no longer maintained and `gobstopper.sh` is offline. Source and historical artifacts remain available for reference.
+>
+> For active coding-agent usage tracking and harness tooling, see [Vapor](https://vapor.town) and [Vapor Trail](https://vapor.town/trail) ([vaportown/vapor-trail](https://github.com/vaportown/vapor-trail)).
+
 <!-- hraness:gobstopper-landing:start -->
 # Gobstopper
 
